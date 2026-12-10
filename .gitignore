@@ -1,0 +1,27 @@
+
+# Environment and database credentials
+.env
+.env.*
+config/database.php
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# Local development
+.idea/
+.vscode/ 
+
+# Backups
+*.sql
+*.zip
+*.bak
+
+# Uploaded temporary files
+/tmp/
+assets/images/products/*_files/

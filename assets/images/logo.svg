@@ -1,0 +1,12 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 100" fill="none">
+
+    <rect width="420" height="100" fill="#171916"></rect>
+
+    <text x="210" y="62" text-anchor="middle" fill="#E9E2D3" font-family="Georgia, serif" font-size="53" letter-spacing="10">
+        VELORA
+    </text>
+
+    <circle cx="377" cy="52" r="3" fill="#A18A65"></circle>
+
+</svg>
